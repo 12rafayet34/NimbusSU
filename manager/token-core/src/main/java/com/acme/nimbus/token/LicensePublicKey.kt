@@ -9,7 +9,7 @@ package com.acme.nimbus.token
  */
 object LicensePublicKey {
     const val SPKI_BASE64: String =
-        "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJfnw3/vfXf7tHbPd0GKDpDfbgNwu1Qbh/IepduvcRca6bmfHR69WWioLswwXifZwlPOepOy7PNDwFvT85Yh56w=="
+        "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEB8Q6BGtohw4xUvkfjQ8zFC7jCeNDpcpTvM2RmdLKMlE0Z7ysLPdv261Ch4uNy6mRpRbcMoxwW3/Rotk6saYYIg=="
 
     /**
      * Killed tokens, checked after the signature. Because validation is offline a token can
