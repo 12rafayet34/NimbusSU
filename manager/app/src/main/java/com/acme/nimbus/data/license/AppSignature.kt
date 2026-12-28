@@ -56,9 +56,9 @@ class AppSignature(private val context: Context) {
     companion object {
         /** kernel/manager/manager_sign.h :: EXPECTED_HASH_FLOWERS */
         const val EXPECTED_SIGNER_SHA256 =
-            "cd582d8ed36abb1eca2c9b6cb4560495558e6c9bee8dafadad26cc3d78a62799"
+            "7898f80bd7f0c2cfd3c4d7fed1b5896eea9e5157ea6f5be5924afca258e2fabe"
 
         /** kernel/manager/manager_sign.h :: EXPECTED_SIZE_FLOWERS */
-        const val EXPECTED_CERT_SIZE = 0x0376
+        const val EXPECTED_CERT_SIZE = 0x01eb
     }
 }
