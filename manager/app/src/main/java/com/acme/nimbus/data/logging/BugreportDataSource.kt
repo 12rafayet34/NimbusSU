@@ -102,7 +102,7 @@ fun getBugreportFile(context: Context, ksuCliRepository: KsuCliRepository): File
         val ksuKernel = Natives.version
         pw.println("KernelSU: $ksuKernel")
         val ksuKernelFull = Natives.getFullVersion()
-        pw.println("Flowers: $ksuKernelFull")
+        pw.println("Nimbus: $ksuKernelFull")
         val safeMode = Natives.isSafeMode
         pw.println("SafeMode: $safeMode")
         val lkmMode = Natives.isLkmMode
