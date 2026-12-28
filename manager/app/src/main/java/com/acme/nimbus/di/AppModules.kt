@@ -222,7 +222,7 @@ val coreModule = module {
             .addInterceptor { chain ->
                 chain.proceed(
                     chain.request().newBuilder()
-                        .header("User-Agent", "Nimbus/${BuildConfig.VERSION_CODE}")
+                        .header("User-Agent", "Flowers/${BuildConfig.VERSION_CODE}")
                         .header("Accept-Language", Locale.getDefault().toLanguageTag())
                         .build(),
                 )
