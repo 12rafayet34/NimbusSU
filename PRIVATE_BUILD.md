@@ -18,13 +18,12 @@ signing key have been replaced so the build is private and self-contained.
 | ksud version name | `1.0.0` (pinned) |
 | Kernel trusted manager cert | `EXPECTED_SIZE_FLOWERS` / `EXPECTED_HASH_FLOWERS` in `kernel/manager/manager_sign.h` |
 | GitHub repo (update check / setup) | `12rafayet34/BakaSU` |
-| Private data root | `/data/.dusk` (nothing is stored in `/data/adb` any more) |
-| Daemon (private ksud) | `/data/.dusk/.dusk` |
-| Working dir | `/data/.dusk/dusk` |
-| Module dirs | `/data/.dusk/pmods` + `/data/.dusk/pmods_update` |
+| Daemon (private ksud) | `/data/adb/.dusk` |
+| Working dir | `/data/adb/dusk` |
+| Module dirs | `/data/adb/pmods` + `/data/adb/pmods_update` |
 | adb root helper lib | `libadbrt.so` (CMake target `adbrt`) |
 | SELinux domain / file type | `u:r:dusk:s0` / `u:object_r:dusk_file:s0` |
-| `/data/adb` | left clean (stock); old installs are migrated out of it on late-load |
+| Legacy compat symlinks | `/data/adb/ksud`, `/data/adb/ksu`, `/data/adb/modules*` → private dirs |
 
 Override at build time without editing code:
 
