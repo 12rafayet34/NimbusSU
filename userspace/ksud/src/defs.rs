@@ -26,7 +26,7 @@ mod android {
     pub const DAEMON_PATH: &str = concatcp!(ADB_DIR, ".dusk");
     pub const LIBADBRT_PATH: &str = concatcp!(LIBRARY_DIR, "libadbrt.so");
 
-    pub const DAEMON_LINK_PATH: &str = concatcp!(BINARY_DIR, "ksud");
+    pub const DAEMON_LINK_PATH: &str = concatcp!(BINARY_DIR, "dusk");
 
     pub const MODULE_DIR: &str = concatcp!(ADB_DIR, "pmods/");
     pub const MODULE_UPDATE_DIR: &str = concatcp!(ADB_DIR, "pmods_update/");
